@@ -1,0 +1,4 @@
+จากโจทย์นี้ได้เรียนรู้การใช้ DOM Selection ด้วย querySelectorAll() 
+เพื่อเลือก element หลายตัวในหน้าเว็บ การเข้าถึง พี่–น้อง–แม่ของ element ด้วย previousElementSibling, nextElementSibling, และ parentElement รวมถึงการเปลี่ยน style ของ element ผ่าน JavaScript 
+และการใช้ forEach() เพื่อวนซ้ำเปลี่ยนข้อความในแต่ละ <li> 
+ทำให้เข้าใจการจัดการและปรับแต่งโครงสร้าง HTML ด้วย JavaScript ได้ดีขึ้น
